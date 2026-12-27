@@ -21,7 +21,7 @@ public class StudentGrade {
     static int readValidMarks(Scanner scanner, String studentName) {
         int marks;
         while (true) {
-            System.out.print("Enter marks for" + studentName + "(0-100): ");
+            System.out.print("Enter marks for " + studentName + "(0-100): ");
             marks = scanner.nextInt();
             if (marks >= 0 && marks <= 100) {
                 return marks;
